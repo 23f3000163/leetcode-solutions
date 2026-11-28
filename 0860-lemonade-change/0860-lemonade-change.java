@@ -5,17 +5,17 @@ class Solution {
         int larger = 0;
 
         for (int i = 0; i < n; i++) {
-            if (smaller == 0 && bills[i] > 5) {
-                return false;
-            }
             if (bills[i] == 5) {
                smaller++;
             }
-            if (bills[i] == 10 && smaller > 0) {
+            else if (bills[i] == 10) {
+                if (smaller == 0) {
+                    return false;
+                }
                 smaller--;
                 larger++;
             }
-            if (bills[i] == 20) {
+            else {
                 if (smaller > 0 && larger > 0) {
                     smaller--;
                     larger--;
