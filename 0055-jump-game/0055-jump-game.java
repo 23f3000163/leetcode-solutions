@@ -9,9 +9,6 @@ class Solution {
             }
             reach = Math.max(reach, i + nums[i]);
         }
-        if (reach >= n - 1) {
-            return true;
-        }
-        return false;
+        return true; 
     }
 }
