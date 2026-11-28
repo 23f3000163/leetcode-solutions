@@ -11,7 +11,7 @@ class Solution {
             if (bills[i] == 5) {
                smaller++;
             }
-            if (bills[i] == 10 & smaller > 0) {
+            if (bills[i] == 10 && smaller > 0) {
                 smaller--;
                 larger++;
             }
