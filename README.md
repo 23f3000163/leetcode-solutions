@@ -25,6 +25,7 @@
 | [0057-insert-interval](https://github.com/23f3000163/leetcode-solutions/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/23f3000163/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/23f3000163/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/23f3000163/leetcode-solutions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/23f3000163/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/23f3000163/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/23f3000163/leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -654,6 +655,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/23f3000163/leetcode-solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/23f3000163/leetcode-solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/23f3000163/leetcode-solutions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/23f3000163/leetcode-solutions/tree/master/0231-power-of-two) |
@@ -826,6 +828,7 @@
 | [0040-combination-sum-ii](https://github.com/23f3000163/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/23f3000163/leetcode-solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/23f3000163/leetcode-solutions/tree/master/0052-n-queens-ii) |
+| [0078-subsets](https://github.com/23f3000163/leetcode-solutions/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/23f3000163/leetcode-solutions/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/23f3000163/leetcode-solutions/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/23f3000163/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
