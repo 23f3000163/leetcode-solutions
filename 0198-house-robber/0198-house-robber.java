@@ -1,26 +1,25 @@
 class Solution {
 
-    static int maxAmount(int[] nums, int index, int[] dp) { 
-        
-        if (index >= nums.length) {
+    private int solve(int[] nums, int idx, int[] dp) {
+        if (idx >= nums.length) {
             return 0;
         }
 
-        if (dp[index] != -1) {
-            return dp[index];
+        if (dp[idx] != -1) {
+            return dp[idx];
         }
+        
+        int include = nums[idx] + solve(nums, idx + 2, dp);
+        int noInclude = solve(nums, idx + 1, dp);
 
-        int include = nums[index] + maxAmount(nums, index + 2, dp);
-        int exclude = maxAmount(nums, index + 1, dp);
-        
-        dp[index] = Math.max(include, exclude);
-        
-        return dp[index];
+        dp[idx] = Math.max(include, noInclude);
+        return dp[idx];
     }
 
     public int rob(int[] nums) {
-        int[] dp = new int[nums.length];
-        Arrays.fill(dp, -1);
-        return maxAmount(nums, 0, dp);
+        int n = nums.length;
+        int[] dp = new int[n + 1];
+        Arrays.fill(dp, - 1);
+        return solve(nums, 0, dp);
     }
 }
