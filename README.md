@@ -140,6 +140,7 @@
 | [3903-smallest-stable-index-i](https://github.com/23f3000163/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/23f3000163/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/23f3000163/leetcode-solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/23f3000163/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -418,6 +419,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/23f3000163/leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [3903-smallest-stable-index-i](https://github.com/23f3000163/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/23f3000163/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/23f3000163/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sliding Window
 |  |
 | ------- |
