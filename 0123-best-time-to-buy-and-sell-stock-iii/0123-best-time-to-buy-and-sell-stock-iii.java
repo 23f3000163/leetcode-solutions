@@ -11,7 +11,7 @@ class Solution {
             return dp[i][k];
         }
 
-        if (k == 4 || k == 2) { //buy
+        if (k % 2 == 0) { //buy
             int c1 = solve(prices, i + 1, n, k - 1, dp) - prices[i];
             int c2 = solve(prices, i + 1, n, k, dp);
             dp[i][k] = Math.max(c1, c2);
