@@ -1,38 +1,12 @@
 class Solution {
-    private int solve(int[] prices, int i, int n, int k, int[][] dp) {
-        if (i == n) {
-            return 0;
-        }
-        if (k == 0) {
-            k = 2;
-        }
-
-        if (dp[i][k] != -1) {
-            return dp[i][k];
-        }
-
-        if (k == 2) { //buy
-            int c1 = solve(prices, i + 1, n, k - 1, dp) - prices[i];
-            int c2 = solve(prices, i + 1, n, k, dp);
-            dp[i][k] = Math.max(c1, c2);
-            return dp[i][k];
-        }
-        else { //sell
-            int c1 = solve(prices, i + 1, n, k - 1, dp) + prices[i];
-            int c2 = solve(prices, i + 1, n, k, dp);
-            dp[i][k] = Math.max(c1, c2);
-            return dp[i][k];
-        }   
-    }
     public int maxProfit(int[] prices) {
-        int n = prices.length;
-        int k = 2;
-        int[][] dp = new int[n + 1][k + 1];
-        for (int i = 0; i < n; i++) {
-            Arrays.fill(dp[i], -1);
-        }
+        int totalProfit = 0;
 
-        int gain = solve(prices, 0, n, k, dp);
-        return Math.max(0, gain);
+        for (int i = 1; i < prices.length; i++) {
+            if (prices[i] > prices[i - 1]) {
+                totalProfit += prices[i] - prices[i - 1];
+            }
+        }
+        return totalProfit;
     }
 }
